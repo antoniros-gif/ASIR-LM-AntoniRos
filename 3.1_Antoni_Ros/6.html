@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Letra DNI</title>
+</head>
+<body>
+    <script>
+        function letraDni(numero) {
+            let letras = "TRWAGMYFPDXBNJZSQVHLCKET";
+            let residuo = numero % 23;
+            return letras.charAt(residuo);
+        }
+        let dniNumero = Number(prompt("Introduce el número de DNI"));
+        let letra = letraDni(dniNumero);
+
+        alert("La letra es " + letra);
+    </script>
+</body>
+</html>

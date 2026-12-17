@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Fecha y hora actual</title>
+</head>
+<body>
+    <script>
+        function dia(numero) {
+            const dias = ["Domingo", "Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado"];
+            return dias[numero - 1] || "Dia no válido";
+        }
+        function mes(numero) {
+            const meses = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+            return meses[numero - 1] || "Mes no válido";
+        }
+        var data = new Date();
+
+        document.write("Dia de la semana: " + dia(data.getDay() + 1) + "<br>");
+        document.write("Dia del mes: " + data.getDate() + "<br>");
+        document.write("Nombre del mes: " + mes(data.getMonth() + 1) + "<br>");
+        document.write("Año: " + data.getFullYear() + "<br>");
+        document.write("Hora: " + data.getHours() + "<br>");
+        document.write("Minutos: " + data.getMinutes() + "<br>");
+        document.write("Segundos: " + data.getSeconds() + "<br>");
+
+    </script>
+</body>
+</html>

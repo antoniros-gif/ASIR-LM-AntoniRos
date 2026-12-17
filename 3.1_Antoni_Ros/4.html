@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dictador de meses</title>
+</head>
+<body>
+    <script>
+        const meses = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+        let número = Number(prompt("Introduce un número del 1 al 12"));
+       
+        if (número >= 1 && número <= 12 ) {
+            alert(meses[número - 1]);
+        } else {
+            alert("Número no válido.");
+        }
+    </script>
+</body>
+</html>
